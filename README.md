@@ -44,13 +44,13 @@ Labo3_Calculatrice.iml
 2. Compiler le projet
 3. Exécuter la classe principale
 
+Apercu
+<img width="769" height="844" alt="image" src="https://github.com/user-attachments/assets/8a84a9d3-ee80-4f41-8f62-fbab34027643" />
 
 
  Objectifs pédagogiques
 Ce projet m’a permis de :
 - comprendre la structure d’un projet Java,
-- utiliser Git pour le versionnement,
-- publier un projet sur GitHub,
 - pratiquer la logique de programmation.
 
 Yannick Fotso
